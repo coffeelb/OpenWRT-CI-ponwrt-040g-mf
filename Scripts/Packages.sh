@@ -50,7 +50,7 @@ UPDATE_PACKAGE "diskmanager" "4IceG/luci-app-mini-diskmanager" "main"
 UPDATE_PACKAGE "easytier" "EasyTier/luci-app-easytier" "main"
 UPDATE_PACKAGE "qmodem" "FUjr/QModem" "main"
 # UPDATE_PACKAGE "viking" "VIKINGYFY/packages" "main" "" "axonhub gecoosac miniupnpd sing-box luci-app-homeproxy luci-app-timewol luci-app-upnp luci-app-wolplus luci-app-wolultra"
-UPDATE_PACKAGE "luci-app-wolplus" "VIKINGYFY/packages" "main" "pkg"
+UPDATE_PACKAGE "coffeelb-packages" "coffeelb/packages" "main" "" "miniupnpd luci-app-upnp"
 UPDATE_PACKAGE "coffeelb" "coffeelb/MimoGate" "main" "" "luci-app-mimogate mihomo-meta"
 UPDATE_PACKAGE "cddns" "coffeelb/luci-app-cddns" "main"
 
